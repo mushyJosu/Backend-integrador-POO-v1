@@ -26,21 +26,17 @@ public class DatabaseConfig {
             HikariConfig config = new HikariConfig();
 
             // Dónde está MySQL y qué BD usar
-            config.setJdbcUrl("jdbc:mysql://localhost:3306/CRITLIGHT" +
-                "?useSSL=false" +
-                "&serverTimezone=UTC" +
-                "&allowPublicKeyRetrieval=true" +
-                "&characterEncoding=UTF-8");
+            config.setJdbcUrl("URL DE LA BD");
 
             // Credenciales — cámbialas por las tuyas
             config.setUsername("root");
-            config.setPassword("MushySecs.2604!");
+            config.setPassword("CONTRASEÑA");
 
             // Configuración del pool
             config.setMaximumPoolSize(10);   // máximo 10 conexiones simultáneas
             config.setMinimumIdle(2);        // mínimo 2 conexiones siempre listas
             config.setConnectionTimeout(30000); // esperar máx 30seg por conexión
-            config.setPoolName("CritlightPool");
+            config.setPoolName("");
 
             dataSource = new HikariDataSource(config);
             System.out.println("Conexión a MySQL establecida correctamente");
